@@ -1,0 +1,30 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+build/
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Withheld datasets & raw media (pending ethics/consent approval for public release)
+data/anonymised/
+data/*.csv
+data/*.json
+*.mp4
+*.webm
+*.avi
+*.mov
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.xlsx
