@@ -2,8 +2,8 @@
 
 ## Paper and Publication Information
 
-* **Status:** Manuscript under major revision (peer review).
-* **DOI / Venue:** *Pending publication* (no DOI assigned yet).
+* **Status:** Unpublished manuscript undergoing peer-review revision (not yet published).
+* **DOI:** To be added after publication.
 
 ---
 
@@ -23,15 +23,20 @@ These three modalities are combined via **adaptive confidence-weighted fusion** 
 
 ## Citation
 
-If you reference this codebase during peer review, please use the following pending BibTeX template:
+### Plain-Text Citation
+
+Dhivya Bharkavi S., Mohanavalli S., Santhoshkumar R., & Smriti Sethu Narayanan. *Multi-Modal Attention State Estimation Using Oculometric, Head Pose, and Gaze Tracking Signals With Adaptive Confidence-Weighted Fusion*. Unpublished manuscript submitted for journal review. Code repository: https://github.com/santhoshkumar1204/Blink-rate-Learner-Attention-monitoring (DOI to be added after publication).
+
+### BibTeX
+
+*(Only the `doi` field is reserved for post-publication update.)*
 
 ```bibtex
-@article{pending_multimodal_attention,
-  title   = {Multi-Modal Attention State Estimation Using Oculometric, Head Pose, and Gaze Tracking Signals With Adaptive Confidence-Weighted Fusion},
-  author  = {[Authors Pending Confirmation]},
-  journal = {[Journal Name Pending]},
-  year    = {[Year Pending]},
-  note    = {Manuscript under major revision; code repository at https://github.com/santhoshkumar1204/Blink-rate-Learner-Attention-monitoring}
+@unpublished{dhivyabharkavi_multimodal_attention,
+  title  = {Multi-Modal Attention State Estimation Using Oculometric, Head Pose, and Gaze Tracking Signals With Adaptive Confidence-Weighted Fusion},
+  author = {Dhivya Bharkavi, S. and Mohanavalli, S. and Santhoshkumar, R. and Smriti Sethu Narayanan},
+  note   = {Manuscript submitted for journal review; code repository at https://github.com/santhoshkumar1204/Blink-rate-Learner-Attention-monitoring},
+  doi    = {TO_BE_ADDED_AFTER_PUBLICATION}
 }
 ```
 
@@ -54,14 +59,14 @@ Blink-rate-Learner-Attention-monitoring/
 │   ├── attention_drift/          # 1m / 5m / 15m rolling-window drift & availability gating
 │   └── data_collection/          # App orchestrator, 5s session recorder, CSV/JSON export panel
 ├── data/
-│   ├── README.md                 # Data-withholding notice pending consent/ethics confirmation
-│   ├── anonymised/               # Excluded via .gitignore pending sharing approval
+│   ├── README.md                 # Notice that the session dataset is not distributed publicly
+│   ├── anonymised/               # Excluded via .gitignore
 │   └── documentation/
-├── analysis/                     # Empty; offline statistical scripts (paper_analytics/) not in workspace
+├── analysis/                     # Empty; offline statistical scripts (paper_analytics/) are not included
 ├── outputs/
-│   ├── figures/                  # Empty; not found in workspace
-│   ├── tables/                   # Empty; not found in workspace
-│   ├── statistical_outputs/      # Empty; not found in workspace
+│   ├── figures/                  # Empty; manuscript figures are not included
+│   ├── tables/                   # Empty; manuscript tables are not included
+│   ├── statistical_outputs/      # Empty; statistical test CSVs are not included
 │   └── validation_reports/       # Module technical & validation reports
 └── docs/
     ├── Software_Requirements.md
@@ -112,12 +117,12 @@ flowchart TD
 
 ## Dataset Description
 
-The study's pilot session (`2026-06-16`) consists of:
+The pilot session analysed in the manuscript consists of:
 
 * **Participants / Sessions:** 1 individual, 1 live browser webcam session (not independent participants).
 * **Observations:** 41 consecutive samples at ~5-second intervals (`206 s` total duration).
 * **Attention-State Distribution:** `High = 14` (`34.15%`), `Medium = 27` (`65.85%`), `Low = 0` (`0%`).
-* **Availability:** Public dataset access is **currently withheld** via `.gitignore` pending formal confirmation of participant consent and ethics sharing permission (see [`data/README.md`](data/README.md) and [`docs/Dataset_Documentation.md`](docs/Dataset_Documentation.md)).
+* **Distribution Scope:** The individual session CSV/JSON exports are not distributed in this public repository. Raw webcam recordings and identifiable participant information are not included. See [`data/README.md`](data/README.md) and [`docs/Dataset_Documentation.md`](docs/Dataset_Documentation.md) for the schema and documentation.
 
 ---
 
@@ -152,8 +157,8 @@ See [`docs/Execution_Instructions.md`](docs/Execution_Instructions.md) for detai
 
 ## Analysis and Reproducibility
 
-* **Application & Analytics Unit Tests:** Reproducible from the provided JavaScript modules (`13/13` unit tests passing in the original workspace).
-* **Offline Statistical Analysis & Figures:** The offline Python analysis scripts (`paper_analytics/`) and generated outputs (`paper_outputs/`) referenced in earlier documentation were **not located** in the project workspace. Consequently, `analysis/` and `outputs/figures/`, `outputs/tables/`, and `outputs/statistical_outputs/` are empty, and end-to-end reproduction of the manuscript's statistical tables and figures is not possible from this repository alone. See [`docs/Reproducibility_Notes.md`](docs/Reproducibility_Notes.md).
+* **Application Execution & Unit Tests:** The browser application modules and analytics unit tests (`attentionDrift.test.js`, `attentionFusion.test.js`, `blinkEvents.test.js`) are included in `src/` and documented in `docs/Execution_Instructions.md`.
+* **Statistical Analysis & Figures:** The offline statistical analysis scripts (`paper_analytics/`) and generated outputs (`paper_outputs/` figures, tables, and statistical test CSVs) are not part of this repository (`analysis/` and `outputs/figures/`, `outputs/tables/`, `outputs/statistical_outputs/` are empty). This repository provides the application source code, technical validation reports (`outputs/validation_reports/`), and documentation required to understand the proposed framework, rather than automated end-to-end reproduction of the manuscript's statistical tables and figures. See [`docs/Reproducibility_Notes.md`](docs/Reproducibility_Notes.md).
 
 ---
 
@@ -171,16 +176,15 @@ See [`docs/Execution_Instructions.md`](docs/Execution_Instructions.md) for detai
 ## Ethics and Data Sharing
 
 * All webcam processing runs client-side in the browser; **no raw webcam video or facial images are stored or included** in this repository.
-* Formal institutional ethics approval, exemption documentation, or signed participant consent forms were not located in the workspace. Accordingly, the pilot dataset is withheld from public release pending author confirmation.
+* The individual session dataset is not distributed as part of this repository. The repository contains the implementation and documentation required to understand the proposed framework.
 
 ---
 
 ## Authors
 
-* `[Authors Pending Confirmation]`
+**Affiliation:** Department of Information Technology, Sri Sivasubramaniya Nadar College of Engineering, Tamil Nadu 603110, India.
 
----
-
-## Acknowledgements
-
-* `[Acknowledgements Pending Confirmation]`
+1. **Dhivya Bharkavi S.** *(Corresponding author: [dhivyabharkavi@ssn.edu.in](mailto:dhivyabharkavi@ssn.edu.in))* — ORCID: [0000-0002-4192-7975](https://orcid.org/0000-0002-4192-7975)
+2. **Mohanavalli S.** — ORCID: [0000-0003-1104-1804](https://orcid.org/0000-0003-1104-1804)
+3. **Santhoshkumar R.** — ORCID: [0009-0000-6304-4703](https://orcid.org/0009-0000-6304-4703)
+4. **Smriti Sethu Narayanan** — ORCID: [0009-0003-9959-3482](https://orcid.org/0009-0003-9959-3482)
