@@ -35,7 +35,7 @@ Dhivya Bharkavi S., Mohanavalli S., Santhoshkumar R., & Smriti Sethu Narayanan. 
 @unpublished{dhivyabharkavi_multimodal_attention,
   title  = {Multi-Modal Attention State Estimation Using Oculometric, Head Pose, and Gaze Tracking Signals With Adaptive Confidence-Weighted Fusion},
   author = {Dhivya Bharkavi, S. and Mohanavalli, S. and Santhoshkumar, R. and Smriti Sethu Narayanan},
-  note   = {Manuscript submitted for journal review; code repository at https://github.com/santhoshkumar1204/Blink-rate-Learner-Attention-monitoring},
+  note   = {Manuscript submitted for journal review},
   doi    = {TO_BE_ADDED_AFTER_PUBLICATION}
 }
 ```
@@ -185,6 +185,6 @@ See [`docs/Execution_Instructions.md`](docs/Execution_Instructions.md) for detai
 **Affiliation:** Department of Information Technology, Sri Sivasubramaniya Nadar College of Engineering, Tamil Nadu 603110, India.
 
 1. **Dhivya Bharkavi S.** *(Corresponding author: [dhivyabharkavi@ssn.edu.in](mailto:dhivyabharkavi@ssn.edu.in))* — ORCID: [0000-0002-4192-7975](https://orcid.org/0000-0002-4192-7975)
-2. **Mohanavalli S.** — ORCID: [0000-0003-1104-1804](https://orcid.org/0000-0003-1104-1804)
+2. **Dr. Mohanavalli S.** — ORCID: [0000-0003-1104-1804](https://orcid.org/0000-0003-1104-1804)
 3. **Santhoshkumar R.** — ORCID: [0009-0000-6304-4703](https://orcid.org/0009-0000-6304-4703)
 4. **Smriti Sethu Narayanan** — ORCID: [0009-0003-9959-3482](https://orcid.org/0009-0003-9959-3482)
